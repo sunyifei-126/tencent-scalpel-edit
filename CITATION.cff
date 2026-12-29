@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "Scalpel Edit in PyTorch"
+message: "Please cite the paper when using Scalpel Edit in research."
+type: software
+version: "0.1.0"
+license: MIT
+authors:
+  - name: Scalpel ranking contributors
+preferred-citation:
+  type: article
+  title: "The Scalpel Edit: Targeted Weight Editing for LLM Rankers in Tencent Yuanbao Search"
+  authors:
+    - family-names: Bao
+      given-names: Ganglin
+    - family-names: Ye
+      given-names: Dezhi
+    - family-names: Cao
+      given-names: Jiahao
+    - family-names: Liu
+      given-names: Aiting
+    - family-names: Deng
+      given-names: Chao
+    - family-names: Liu
+      given-names: Jie
+    - family-names: Liang
+      given-names: Haijin
+    - family-names: Shi
+      given-names: Haibo
+    - family-names: Ma
+      given-names: Jin
+  journal: arXiv
+  year: 2026
+  url: "https://arxiv.org/abs/2612.40698"
